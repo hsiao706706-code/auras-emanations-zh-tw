@@ -55,7 +55,7 @@ export function NewAuraButton({ disabled, targetedItems }: NewAuraButtonProps) {
                         )
                     }
                 >
-                    New
+                    新增
                 </Button>
                 <Button
                     size="small"
