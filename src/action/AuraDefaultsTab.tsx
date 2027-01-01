@@ -92,7 +92,7 @@ function PresetEditor({
                     startIcon={<DeleteIcon />}
                     disabled={disableDelete}
                 >
-                    Delete
+                    刪除
                 </Button>
                 <CopyButton config={config} />
             </CardActions>
@@ -158,7 +158,7 @@ export function AuraDefaultsTab() {
                             createPreset("新預設", DEFAULT_AURA_CONFIG)
                         }
                     >
-                        New
+                        新增
                     </Button>
                     <Button
                         size="small"
@@ -202,12 +202,12 @@ export function AuraDefaultsTab() {
                                             onClick={() => {
                                                 setOpen(false);
                                                 createPresetGroup(
-                                                    "新預設 Group",
+                                                    "新預設群組",
                                                     [],
                                                 );
                                             }}
                                         >
-                                            新預設 Group
+                                            新預設群組
                                         </MenuItem>
                                     </MenuList>
                                 </ClickAwayListener>
