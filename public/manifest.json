@@ -1,13 +1,13 @@
 {
-  "name": "Auras and Emanations",
-  "description": "Add and manage measurement-aware auras in several styles with any character.",
+  "name": "光環與靈氣",
+  "description": "為角色新增及管理多種樣式、可配合測量格線的光環。",
   "version": "1.9.1",
   "manifest_version": 1,
   "author": "desain",
   "icon": "/logo.png",
   "homepage_url": "https://github.com/desain/owlbear-emanation",
   "action": {
-    "title": "Aura Settings",
+    "title": "光環設定",
     "icon": "/logo.png",
     "popover": "/action.html",
     "height": 100,
