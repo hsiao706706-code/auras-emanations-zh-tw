@@ -39,7 +39,7 @@ async function createContextMenu() {
         icons: [
             {
                 icon: add,
-                label: "Add Aura",
+                label: "新增光環",
                 filter: {
                     every: [
                         { key: "type", value: "IMAGE", coordinator: "||" },
@@ -51,7 +51,7 @@ async function createContextMenu() {
             },
             {
                 icon: add,
-                label: "Add Aura",
+                label: "新增光環",
                 filter: {
                     every: [
                         { key: "type", value: "SHAPE" },
@@ -71,7 +71,7 @@ async function createContextMenu() {
         icons: [
             {
                 icon: edit,
-                label: "Edit Auras",
+                label: "編輯光環",
                 filter: {
                     every: [
                         {
