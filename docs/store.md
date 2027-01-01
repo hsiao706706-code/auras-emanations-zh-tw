@@ -3,12 +3,12 @@ title: 光環與靈氣
 description: 為角色新增及管理多種樣式、可配合測量格線的光環。
 author: desain
 image: https://github.com/user-attachments/assets/685f5be5-b248-456b-87ab-153e9764a074
-icon: https://owlbear-emanation.pages.dev/logo.png
+icon: https://hsiao706706-code.github.io/auras-emanations-zh-tw/logo.png
 learn-more: https://github.com/hsiao706706-code/auras-emanations-zh-tw
 tags:
     - tool
     - combat
-manifest: https://owlbear-emanation.pages.dev/manifest.json
+manifest: https://hsiao706706-code.github.io/auras-emanations-zh-tw/manifest.json
 ---
 
 # 光環與靈氣
