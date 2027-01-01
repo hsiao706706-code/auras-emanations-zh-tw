@@ -46,7 +46,7 @@ export function SettingsTab() {
                     label="啟用右鍵選單"
                 />
                 <FormHelperText>
-                    啟用右鍵選單 items to add or edit auras on tokens.
+                    啟用右鍵選單項目，以便在棋子上新增或編輯光環。
                 </FormHelperText>
                 <FormControlLabel
                     control={
@@ -60,8 +60,7 @@ export function SettingsTab() {
                     label="顯示進階選項"
                 />
                 <FormHelperText>
-                    Enable advanced options in UI: extra layers, blend modes,
-                    and aura types.
+                    在介面中顯示進階選項，例如額外圖層、混合模式與光環樣式。
                 </FormHelperText>
             </FormGroup>
             {role === "GM" && (
@@ -69,8 +68,7 @@ export function SettingsTab() {
                     <Divider sx={{ mb: 2 }}></Divider>
                     <Typography variant="h6">場景設定</Typography>
                     <FormHelperText sx={{ mb: 2 }}>
-                        These settings apply to the whole scene, and are only
-                        visible to the GM.
+                        這些設定會套用至整個場景，且只有 GM 可以看見。
                     </FormHelperText>
                     <SceneReadyGate>
                         <FormGroup sx={{ mb: 2 }}>
@@ -86,8 +84,7 @@ export function SettingsTab() {
                                 label="光環貼合格線"
                             />
                             <FormHelperText>
-                                Makes aura styles which support highlighting
-                                grid cells do so.
+                                讓支援格線的光環樣式依照格線形狀顯示。
                             </FormHelperText>
                         </FormGroup>
                         <OverrideShapeSelector
