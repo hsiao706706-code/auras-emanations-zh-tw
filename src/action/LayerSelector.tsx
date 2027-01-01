@@ -27,7 +27,7 @@ export const LayerSelector: FC<
         (store) => store.showAdvancedOptions,
     );
     return (
-        <Control {...props} label="Layer">
+        <Control {...props} label="圖層">
             <Select
                 size="small"
                 value={value}
