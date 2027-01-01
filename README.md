@@ -6,7 +6,11 @@
 
 ## 安裝
 
-可從 [Owlbear Rodeo 擴充功能商店](https://extensions.owlbear.rodeo/auras-and-emanations) 安裝原版擴充功能。此倉庫是繁體中文化版本的原始碼；中文版本的測試與部署資訊將在確認完成後補上。
+**繁體中文版安裝：** 在 Owlbear Rodeo 的擴充功能管理中新增自訂擴充功能，貼上以下 Manifest 網址：
+
+`https://hsiao706706-code.github.io/auras-emanations-zh-tw/manifest.json`
+
+本倉庫是 Auras and Emanations 的繁體中文化分支，安裝後是獨立發布的相容版本，並非能直接修改原版 iframe 的通用補丁。原版與中文化版本請勿同時啟用，以免功能重複。
 
 ## 功能特色
 
