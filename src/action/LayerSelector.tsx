@@ -13,12 +13,14 @@ interface LayerSelectorProps {
 }
 
 const LAYER_TRANSLATIONS: Record<string, string> = {
-    MAP: "地圖",
+    BACKGROUND: "背景",
+    MAP: "地圖", 
     DRAWING: "繪圖",
     ATTACHMENT: "附加物",
     CHARACTER: "角色",
     NOTE: "筆記",
     POINTER: "指示器",
+    FOG: "戰爭迷霧",
     GRID: "格線",
     POST_PROCESS: "後製效果",
 };
