@@ -128,7 +128,7 @@ function AuraControls({
                     startIcon={<DeleteIcon />}
                     onClick={() => removeAuras(auras)}
                 >
-                    Delete
+                    刪除
                 </Button>
                 <CopyButton config={config} />
             </CardActions>
@@ -288,7 +288,7 @@ export function EditTab() {
                         onClick={() => removeAllAuras(targetedItems.map(getId))}
                         disabled={noSelection}
                     >
-                        Delete All
+                        刪除全部
                     </Button>
                 </Stack>
             </SceneReadyGate>
