@@ -51,7 +51,7 @@ function PresetEditor({
         <Card sx={{ mb: 1 }}>
             <CardHeader
                 title={
-                    <Control label="Preset Name">
+                    <Control label="預設名稱">
                         <TextField
                             value={name}
                             onChange={(e) => setPresetName(id, e.target.value)}
@@ -150,12 +150,12 @@ export function AuraDefaultsTab() {
                 <ButtonGroup
                     variant="outlined"
                     ref={anchorRef}
-                    aria-label="split button"
+                    aria-label="分割按鈕"
                 >
                     <Button
                         startIcon={<AddCircleIcon />}
                         onClick={() =>
-                            createPreset("New Preset", DEFAULT_AURA_CONFIG)
+                            createPreset("新預設", DEFAULT_AURA_CONFIG)
                         }
                     >
                         New
@@ -202,12 +202,12 @@ export function AuraDefaultsTab() {
                                             onClick={() => {
                                                 setOpen(false);
                                                 createPresetGroup(
-                                                    "New Preset Group",
+                                                    "新預設 Group",
                                                     [],
                                                 );
                                             }}
                                         >
-                                            New Preset Group
+                                            新預設 Group
                                         </MenuItem>
                                     </MenuList>
                                 </ClickAwayListener>
@@ -217,7 +217,7 @@ export function AuraDefaultsTab() {
                 </Popper>
                 <PasteButton
                     onPaste={(message) => {
-                        createPreset("New Preset", toConfig(message));
+                        createPreset("新預設", toConfig(message));
                     }}
                 />
             </Stack>
