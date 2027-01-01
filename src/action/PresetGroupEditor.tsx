@@ -44,7 +44,7 @@ export function PresetGroupEditor({
         <Card sx={{ mb: 1 }}>
             <CardHeader
                 title={
-                    <Control label="Preset Group Name">
+                    <Control label="預設群組名稱">
                         <TextField
                             value={presetGroup.name}
                             onChange={(e) =>
@@ -88,7 +88,7 @@ export function PresetGroupEditor({
                         <TextField
                             {...params}
                             variant="outlined"
-                            label="Presets"
+                            label="包含的預設"
                         />
                     )}
                 />
