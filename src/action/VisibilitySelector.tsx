@@ -24,7 +24,7 @@ export function VisibilitySelector({
     const visibilityControlledByOther =
         value && value !== playerId && value !== "!" + playerId;
     return (
-        <Control {...props} label="Visibility">
+        <Control {...props} label="可見性">
             <Select
                 size="small"
                 value={textValue}
@@ -46,7 +46,7 @@ export function VisibilitySelector({
                             verticalAlign: "middle",
                         }}
                     />
-                    Visible to Everyone
+                    所有人可見
                 </MenuItem>
                 <MenuItem value={playerId}>
                     <DisabledVisible
@@ -55,7 +55,7 @@ export function VisibilitySelector({
                             verticalAlign: "middle",
                         }}
                     />
-                    Visible to Only Me
+                    僅自己可見
                 </MenuItem>
                 <MenuItem value={"!" + playerId}>
                     <DisabledVisible
@@ -64,7 +64,7 @@ export function VisibilitySelector({
                             verticalAlign: "middle",
                         }}
                     />
-                    Visible to Everyone Except Me
+                    所有人可見 Except Me
                 </MenuItem>
                 <MenuItem value={NOBODY}>
                     <VisibilityOff
@@ -73,11 +73,11 @@ export function VisibilitySelector({
                             verticalAlign: "middle",
                         }}
                     />
-                    Invisible
+                    不可見
                 </MenuItem>
                 {visibilityControlledByOther && (
                     <MenuItem disabled value={value}>
-                        <em>Visibility Controlled by Another Player</em>
+                        <em>可見性由其他玩家控制</em>
                     </MenuItem>
                 )}
             </Select>
