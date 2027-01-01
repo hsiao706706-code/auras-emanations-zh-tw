@@ -12,13 +12,17 @@ interface LayerSelectorProps {
     onChange: (layer: Layer) => void;
 }
 
-const LAYER_NAMES = LAYERS.map((layer) =>
-    layer
-        .toLowerCase()
-        .split("_")
-        .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-        .join(" "),
-);
+const LAYER_TRANSLATIONS: Record<string, string> = {
+    MAP: "地圖",
+    DRAWING: "繪圖",
+    ATTACHMENT: "附加物",
+    CHARACTER: "角色",
+    NOTE: "筆記",
+    POINTER: "指示器",
+    GRID: "格線",
+    POST_PROCESS: "後製效果",
+};
+const LAYER_NAMES = LAYERS.map((layer) => LAYER_TRANSLATIONS[layer] ?? layer);
 
 export const LayerSelector: FC<
     LayerSelectorProps & Omit<FormControlProps, "onChange">
@@ -42,7 +46,7 @@ export const LayerSelector: FC<
                 {LAYERS.map((layer, i) => {
                     const { icon: Icon, isAdvanced } = LAYER_ICONS[layer];
 
-                    // Don't show advanced layers unless they're selected
+                    // 未啟用進階選項時，除非目前已選取，否則不顯示進階圖層
                     if (isAdvanced && !showAdvancedOptions && value !== layer) {
                         return null;
                     }
