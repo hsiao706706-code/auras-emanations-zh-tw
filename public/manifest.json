@@ -16,7 +16,7 @@
   "permissions": [
     {
       "name": "clipboard-write",
-      "reason": "Copy aura settings to the clipboard"
+      "reason": "將光環設定複製到剪貼簿"
     },
     {
       "name": "clipboard-read",
