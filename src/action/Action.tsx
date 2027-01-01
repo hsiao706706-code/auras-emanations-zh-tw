@@ -51,9 +51,9 @@ export function Action() {
                 onChange={(_, value: number) => setCurrentTab(value)}
                 sx={{ mb: 2 }}
             >
-                <Tab icon={<EditIcon />} label="Edit" />
-                <Tab icon={<TuneIcon />} label="Defaults" />
-                <Tab icon={<SettingsIcon />} label="Settings" />
+                <Tab icon={<EditIcon />} label="編輯" />
+                <Tab icon={<TuneIcon />} label="預設" />
+                <Tab icon={<SettingsIcon />} label="設定" />
             </Tabs>
 
             <Box sx={{ pb: 2 }}>
