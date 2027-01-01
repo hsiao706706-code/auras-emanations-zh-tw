@@ -38,7 +38,7 @@ export const CustomShaderInput: FC<CustomShaderInputProps> = ({
                 onClick={() => onChange(displayValue)}
                 sx={{ ml: "auto", mb: 2 }}
             >
-                Save
+                儲存
             </Button>
         </>
     );
