@@ -141,6 +141,38 @@ const BLEND_MODE_DESCRIPTIONS: Record<
     },
 };
 
+const BLEND_MODE_NAMES: Record<BlendMode, string> = {
+    CLEAR: "清除",
+    SRC: "僅顯示光環",
+    DST: "僅顯示背景",
+    SRC_OVER: "光環覆蓋背景（預設）",
+    DST_OVER: "背景覆蓋光環",
+    SRC_IN: "光環與背景重疊部分",
+    DST_IN: "背景與光環重疊部分",
+    SRC_OUT: "光環未重疊部分",
+    DST_OUT: "背景未重疊部分",
+    SRC_ATOP: "光環置於背景上方（限重疊處）",
+    DST_ATOP: "背景置於光環上方（限重疊處）",
+    XOR: "排除重疊部分",
+    PLUS: "加亮",
+    MODULATE: "調變",
+    SCREEN: "濾色",
+    OVERLAY: "覆疊",
+    DARKEN: "變暗",
+    LIGHTEN: "變亮",
+    COLOR_DODGE: "加亮顏色",
+    COLOR_BURN: "加深顏色",
+    HARD_LIGHT: "強烈光源",
+    SOFT_LIGHT: "柔光",
+    DIFFERENCE: "差值",
+    EXCLUSION: "排除",
+    MULTIPLY: "色彩增值",
+    HUE: "色相",
+    SATURATION: "飽和度",
+    COLOR: "顏色",
+    LUMINOSITY: "明度",
+};
+
 interface BlendModeSelectorProps {
     value: BlendMode;
     onChange: (blendMode: BlendMode) => void;
@@ -172,7 +204,7 @@ export const BlendModeSelector: FC<
                 ).map((blendMode) => (
                     <MenuItem key={blendMode} value={blendMode}>
                         <ListItemText
-                            primary={blendMode}
+                            primary={BLEND_MODE_NAMES[blendMode]}
                             secondary={
                                 <Typography
                                     variant="body2"
