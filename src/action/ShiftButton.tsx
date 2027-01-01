@@ -15,7 +15,7 @@ export const ShiftButton: React.FC = () => {
     };
 
     return (
-        <Tooltip title="Reposition auras">
+        <Tooltip title="重新定位光環">
             <IconButton
                 color={isActive ? "primary" : "default"}
                 onClick={handleClick}
