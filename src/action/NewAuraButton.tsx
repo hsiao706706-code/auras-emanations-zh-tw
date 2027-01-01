@@ -44,7 +44,7 @@ export function NewAuraButton({ disabled, targetedItems }: NewAuraButtonProps) {
             <ButtonGroup
                 variant="outlined"
                 ref={anchorRef}
-                aria-label="split button"
+                aria-label="新增光環選項"
                 disabled={disabled}
             >
                 <Button
