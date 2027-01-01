@@ -64,7 +64,7 @@ export function VisibilitySelector({
                             verticalAlign: "middle",
                         }}
                     />
-                    所有人可見 Except Me
+                    所有人可見（不包含自己）
                 </MenuItem>
                 <MenuItem value={NOBODY}>
                     <VisibilityOff
