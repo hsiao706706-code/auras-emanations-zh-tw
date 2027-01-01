@@ -16,127 +16,127 @@ const BLEND_MODE_DESCRIPTIONS: Record<
     { description: string; isAdvanced: boolean }
 > = {
     CLEAR: {
-        description: "Clears the destination where the aura is drawn",
+        description: "清除光環繪製位置的背景內容",
         isAdvanced: true,
     },
     SRC: {
-        description: "Only the aura is drawn, ignoring the background",
+        description: "只繪製光環，不顯示背景",
         isAdvanced: true,
     },
     DST: {
-        description: "Only the background is drawn, ignoring the aura",
+        description: "只顯示背景，不繪製光環",
         isAdvanced: true,
     },
     SRC_OVER: {
-        description: "Default: Draws aura on top of background",
+        description: "預設：將光環繪製在背景上方",
         isAdvanced: false,
     },
     DST_OVER: {
-        description: "Draws background on top of aura",
+        description: "將背景繪製在光環上方",
         isAdvanced: true,
     },
     SRC_IN: {
-        description: "Shows aura only where it overlaps the background",
+        description: "只顯示與背景重疊部分的光環",
         isAdvanced: true,
     },
     DST_IN: {
-        description: "Shows background only where it overlaps the aura",
+        description: "只顯示與光環重疊部分的背景",
         isAdvanced: true,
     },
     SRC_OUT: {
-        description: "Shows aura only where it does not overlap the background",
+        description: "只顯示未與背景重疊的光環部分",
         isAdvanced: true,
     },
     DST_OUT: {
-        description: "Shows background only where it does not overlap the aura",
+        description: "只顯示未與光環重疊的背景部分",
         isAdvanced: true,
     },
     SRC_ATOP: {
         description:
-            "Draws aura only where it overlaps the background, background elsewhere",
+            "重疊處顯示光環，其餘位置顯示背景",
         isAdvanced: true,
     },
     DST_ATOP: {
         description:
-            "Draws background only where it overlaps the aura, aura elsewhere",
+            "重疊處顯示背景，其餘位置顯示光環",
         isAdvanced: true,
     },
     XOR: {
-        description: "Shows aura and background only where they do not overlap",
+        description: "只顯示光環與背景彼此未重疊的部分",
         isAdvanced: true,
     },
     PLUS: {
-        description: "Adds aura and background colors (brighten)",
+        description: "將光環與背景顏色相加（提亮）",
         isAdvanced: false,
     },
     MODULATE: {
-        description: "Multiplies aura and background colors",
+        description: "將光環與背景顏色相乘",
         isAdvanced: true,
     },
     SCREEN: {
-        description: "Lightens by inverting, multiplying, and inverting again",
+        description: "透過反轉、相乘再反轉來提亮",
         isAdvanced: false,
     },
     OVERLAY: {
-        description: "Combines multiply and screen for contrast",
+        description: "結合色彩增值與濾色，以增加對比",
         isAdvanced: false,
     },
     DARKEN: {
-        description: "Keeps the darker color",
+        description: "保留較暗的顏色",
         isAdvanced: true,
     },
     LIGHTEN: {
-        description: "Keeps the lighter color",
+        description: "保留較亮的顏色",
         isAdvanced: true,
     },
     COLOR_DODGE: {
         description:
-            "Divides the background layer by the inverted aura layer (brighten)",
+            "以反轉後的光環顏色除以背景顏色（提亮）",
         isAdvanced: false,
     },
     COLOR_BURN: {
         description:
-            "Divides the inverted background layer by the aura layer, and then inverts the result (darken)",
+            "以光環顏色除以反轉後的背景顏色，再反轉結果（變暗）",
         isAdvanced: false,
     },
     HARD_LIGHT: {
-        description: "Combines multiply and screen based on aura",
+        description: "依光環顏色結合色彩增值與濾色",
         isAdvanced: true,
     },
     SOFT_LIGHT: {
-        description: "Softly combines aura and background",
+        description: "柔和地混合光環與背景",
         isAdvanced: true,
     },
     DIFFERENCE: {
-        description: "Subtracts darker color from lighter",
+        description: "以較亮顏色減去較暗顏色",
         isAdvanced: true,
     },
     EXCLUSION: {
-        description: "Similar to difference but lower contrast",
+        description: "類似差值模式，但對比較低",
         isAdvanced: true,
     },
     MULTIPLY: {
-        description: "Multiplies aura and background colors (darken)",
+        description: "將光環與背景顏色相乘 (darken)",
         isAdvanced: false,
     },
     HUE: {
         description:
-            "Uses the hue of the aura and the saturation/luminosity of the background",
+            "使用光環的色相，以及背景的飽和度與亮度",
         isAdvanced: false,
     },
     SATURATION: {
         description:
-            "Uses the saturation of the aura and the hue/luminosity of the background",
+            "使用光環的飽和度，以及背景的色相與亮度",
         isAdvanced: false,
     },
     COLOR: {
         description:
-            "Uses the color of the aura and the luminosity of the background",
+            "使用光環的顏色，以及背景的亮度",
         isAdvanced: false,
     },
     LUMINOSITY: {
         description:
-            "Uses the luminosity of the aura and the color of the background",
+            "使用光環的亮度，以及背景的顏色",
         isAdvanced: false,
     },
 };
@@ -153,7 +153,7 @@ export const BlendModeSelector: FC<
         (store) => store.showAdvancedOptions,
     );
     return (
-        <Control {...props} label="Blend Mode">
+        <Control {...props} label="混合模式">
             <Select
                 size="small"
                 value={value}
