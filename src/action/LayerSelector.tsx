@@ -13,16 +13,21 @@ interface LayerSelectorProps {
 }
 
 const LAYER_TRANSLATIONS: Record<string, string> = {
-    BACKGROUND: "背景",
-    MAP: "地圖", 
-    DRAWING: "繪圖",
     ATTACHMENT: "附加物",
     CHARACTER: "角色",
+    DRAWING: "繪圖",
+    FOG: "戰爭迷霧",
+    MAP: "地圖",
+    MOUNT: "坐騎",
     NOTE: "筆記",
     POINTER: "指示器",
-    FOG: "戰爭迷霧",
+    PROP: "物件",
+    RULER: "測量尺",
+    TEXT: "文字",
     GRID: "格線",
+    CONTROL: "控制項",
     POST_PROCESS: "後製效果",
+    POPOVER: "彈出視窗",
 };
 const LAYER_NAMES = LAYERS.map((layer) => LAYER_TRANSLATIONS[layer] ?? layer);
 
