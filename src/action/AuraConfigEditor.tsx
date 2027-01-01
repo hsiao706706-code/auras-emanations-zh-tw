@@ -75,7 +75,7 @@ export function AuraConfigEditor({
                         }
                     />
                     <SliderControl
-                        label="Opacity"
+                        label="不透明度"
                         icon={<OpacityIcon color="disabled" />}
                         value={getOpacity(config.style)}
                         onChange={(opacity) =>
@@ -118,7 +118,7 @@ export function AuraConfigEditor({
             {isDistortStyle(config.style) && (
                 <Stack direction="row">
                     <SliderControl
-                        label="Warp Factor"
+                        label="扭曲強度"
                         icon={<StormIcon color="disabled" />}
                         value={getWarpFactor(config.style)}
                         onChange={(warpFactor) => {
@@ -134,7 +134,7 @@ export function AuraConfigEditor({
                 </Stack>
             )}
             <details>
-                <summary>Advanced Options</summary>
+                <summary>進階選項</summary>
                 <Stack spacing={2} sx={{ mt: 2 }}>
                     <VisibilitySelector
                         fullWidth
