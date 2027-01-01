@@ -41,6 +41,6 @@ export const PasteButton: FC<PasteButtonProps> = ({ onPaste, ...props }) => (
             }
         }}
     >
-        Paste
+        貼上
     </Button>
 );
