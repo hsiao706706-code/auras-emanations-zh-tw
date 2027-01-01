@@ -18,11 +18,11 @@ async function copyToClipboard(message: CreateAurasMessage) {
     try {
         await navigator.clipboard.writeText(JSON.stringify(message));
         await OBR.notification.show(
-            "Copied aura style settings to clipboard",
+            "已將光環樣式設定複製到剪貼簿",
             "SUCCESS",
         );
     } catch {
-        complain("Failed to copy aura style settings to clipboard");
+        complain("無法將光環樣式設定複製到剪貼簿");
     }
 }
 
@@ -48,6 +48,6 @@ export const CopyButton: FC<{ config: AuraConfig }> = ({ config }) => (
             await copyToClipboard(message);
         }}
     >
-        Copy to Clipboard
+        複製到剪貼簿
     </Button>
 );
