@@ -29,9 +29,9 @@ export function SettingsTab() {
     );
     return (
         <>
-            <Typography variant="h6">Personal Settings</Typography>
+            <Typography variant="h6">個人設定</Typography>
             <FormHelperText sx={{ mb: 2 }}>
-                These settings only apply to you, and are saved to your browser.
+                這些設定僅套用於你，並儲存在你的瀏覽器中。
             </FormHelperText>
             <FormGroup sx={{ mb: 2 }}>
                 <FormControlLabel
@@ -43,10 +43,10 @@ export function SettingsTab() {
                             }
                         />
                     }
-                    label="Enable context menu"
+                    label="啟用右鍵選單"
                 />
                 <FormHelperText>
-                    Enable context menu items to add or edit auras on tokens.
+                    啟用右鍵選單 items to add or edit auras on tokens.
                 </FormHelperText>
                 <FormControlLabel
                     control={
@@ -57,7 +57,7 @@ export function SettingsTab() {
                             }
                         />
                     }
-                    label="Show advanced options"
+                    label="顯示進階選項"
                 />
                 <FormHelperText>
                     Enable advanced options in UI: extra layers, blend modes,
@@ -67,7 +67,7 @@ export function SettingsTab() {
             {role === "GM" && (
                 <>
                     <Divider sx={{ mb: 2 }}></Divider>
-                    <Typography variant="h6">Scene Settings</Typography>
+                    <Typography variant="h6">場景設定</Typography>
                     <FormHelperText sx={{ mb: 2 }}>
                         These settings apply to the whole scene, and are only
                         visible to the GM.
@@ -83,7 +83,7 @@ export function SettingsTab() {
                                         }
                                     />
                                 }
-                                label="Shape auras to grid"
+                                label="光環貼合格線"
                             />
                             <FormHelperText>
                                 Makes aura styles which support highlighting
@@ -104,7 +104,7 @@ export function SettingsTab() {
                 color="textSecondary"
                 variant="subtitle2"
             >
-                Auras & Emanations version {version}
+                光環與靈氣 版本 {version}
             </Typography>
         </>
     );
