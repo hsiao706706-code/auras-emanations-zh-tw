@@ -31,7 +31,7 @@ function CurrentImageDisplay({ image }: { image: ImageContent }) {
     return image.mime.startsWith("image/") ? (
         <img
             src={image.url}
-            alt="Selected aura"
+            alt="已選取的光環圖片"
             style={{
                 maxWidth: "100%",
                 maxHeight: "100%",
@@ -52,7 +52,7 @@ function CurrentImageDisplay({ image }: { image: ImageContent }) {
             }}
         >
             <source src={image.url} type={image.mime} />
-            Cannot render video.
+            無法播放影片。
         </video>
     );
 }
@@ -78,7 +78,7 @@ export function ImageSelector({
             }
         } catch (e) {
             console.log(e);
-            let error = "Failed to get image";
+            let error = "無法取得圖片";
             if (
                 isObject(e) &&
                 "error" in e &&
@@ -93,7 +93,7 @@ export function ImageSelector({
     };
 
     return (
-        <Control {...props} label="Image">
+        <Control {...props} label="圖片">
             <Button
                 variant="outlined"
                 onClick={handleSelectImage}
