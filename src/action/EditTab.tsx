@@ -221,7 +221,7 @@ const ExtantAuras = ({ targetedItems }: { targetedItems: Item[] }) =>
                     color="textSecondary"
                     variant="subtitle2"
                 >
-                    No auras; click 'New' to add an aura.
+                    目前沒有光環；點選「新增」來建立光環。
                 </Typography>
             );
         }
@@ -236,7 +236,7 @@ export function EditTab() {
     );
 
     const noSelection = targetedItems.length === 0;
-    const header = noSelection ? "Select items to add or edit auras" : "";
+    const header = noSelection ? "選取項目以新增或編輯光環" : "";
 
     if (!playerSettingsSensible) {
         return null;
