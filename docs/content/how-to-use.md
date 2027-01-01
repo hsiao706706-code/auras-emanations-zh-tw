@@ -1,251 +1,159 @@
-# How to use
+# 使用說明
 
-### Adding an aura
+## 新增光環
 
-![Add Aura](https://github.com/user-attachments/assets/ba002d01-ed73-4d9c-8445-d5269b0fc6d5)
+![新增光環](https://github.com/user-attachments/assets/ba002d01-ed73-4d9c-8445-d5269b0fc6d5)
 
-Select one or more character tokens, then right click and click the 'Add Aura' item that appears on the context menu. You can also press 'E' (for Emanation - A for Aura was taken :P) while the context menu is open to add one quickly.
+先選取一個或多個角色棋子，在棋子上按右鍵，並選擇右鍵選單中的「新增光環」。也可以在右鍵選單開啟時按下 **E** 快速新增（E 代表 Emanation）。
 
-The aura will be centered on the source's origin point (the center of the controls when you edit the item). This means that if the image's center is offset from the origin, the aura will not appear in the center of the image. You can adjust the aura positioning using the 'Reposition Auras' feature below.
+光環預設會以來源物件的原點為中心，也就是編輯物件時控制點的中心。如果圖片本身的中心與原點不同，光環可能不會正好出現在圖片中央。你可以使用下方的「重新定位光環」功能調整位置。
 
-### Editing aura parameters
+## 編輯光環
 
-![Edit Auras](https://github.com/user-attachments/assets/109a5abd-6bf7-442d-af0c-ee431cbbaa92)
+![編輯光環](https://github.com/user-attachments/assets/109a5abd-6bf7-442d-af0c-ee431cbbaa92)
 
-When any selected token has at least one aura, you will see the 'Edit Auras' menu option (with the same 'E' shortcut), which lets you manage auras for those characters through the 'Aura Settings' action in the top left.
+當選取的棋子至少有一個光環時，右鍵選單會出現「編輯光環」（快捷鍵同樣是 **E**）。你可以透過左上角的「光環設定」操作面板管理這些光環。
 
-![Edit Tab](https://github.com/user-attachments/assets/0278c551-2886-433f-9400-e1f27c54e84a)
+![編輯分頁](https://github.com/user-attachments/assets/0278c551-2886-433f-9400-e1f27c54e84a)
 
-You can also open the action in the 'Edit' tab and then select tokens to add or edit auras.
+也可以先開啟操作面板的「編輯」分頁，再選取棋子來新增或編輯光環。
 
-Menu options:
+### 編輯選項
 
--   **Style**: Display style of the aura (see below).
--   **Size**: Size of the aura, in the same units as the grid.
--   **Color**: Aura color. Editable with your browser's native color picker. By default, the color will be your player color.
--   **Opacity**: Aura opacity.
--   **Image**: For image auras, selects which image asset to use as the aura.
--   **Delete**: Remove this aura from the character.
--   **Copy to Clipboard**: Copy this aura's settings to your OS clipboard.
--   **New**: Add another aura to the characters using the top preset from the 'Defaults' tab. If multiple characters are selected, this button will add a new aura to all of them.
--   **New (arrow)**: Add another aura to the characters using a preset from the menu.
--   **Paste**: Allows you to add a previously-copied aura to a token.
--   **Delete All**: Remove all auras from the selected characters.
+- **樣式**：設定光環的顯示樣式，詳細說明請參閱下方「光環樣式」。
+- **大小**：設定光環大小，單位與場景格線使用的單位相同。
+- **顏色**：設定光環顏色，可使用瀏覽器內建的色彩選擇器。預設使用玩家顏色。
+- **不透明度**：調整光環的不透明程度。
+- **圖片**：圖片樣式的光環可在此選擇要使用的素材。
+- **刪除**：從角色上移除此光環。
+- **複製到剪貼簿**：將目前光環設定複製到系統剪貼簿。
+- **新增**：使用「預設」分頁中的第一個預設，替選取的角色新增光環。若選取多個角色，會一併套用至所有角色。
+- **新增選單**：從預設清單選擇要新增的光環。
+- **貼上**：將先前複製的光環設定套用到棋子。
+- **刪除全部**：移除選取角色身上的所有光環。
 
-Options under 'Advanced Options':
+### 進階選項
 
--   **Visibility**: Lets you control which players can see the aura.
--   **Layer**: Which layer the aura is drawn on. Some aura types require the POST_PROCESS layer, and cannot be changed.
--   **Blend Mode**: For shader-based auras, sets the graphical [blend mode](https://en.wikipedia.org/wiki/Blend_modes) for the shader. Ideas: 'PLUS' with the 'Glow' aura is good for simulating lights, and with a pure white 'Range' aura, 'DIFFERENCE' creates an area of negative color, and 'SATURATION' creates an aura that makes the world inside it grayscale.
--   **Shape Override**: Set the shape of an aura manually, rather than auras taking their shapes from the grid settings. This setting overrides any scene-global aura shape setting.
+- **可見性**：控制哪些玩家可以看見光環。
+- **圖層**：設定光環繪製在哪個圖層。部分光環樣式必須使用「後製效果」圖層，無法變更。
+- **混合模式**：為著色器效果類光環設定圖形混合模式。更多資訊可參考[混合模式說明](https://en.wikipedia.org/wiki/Blend_modes)。例如，將「光暈」樣式搭配 PLUS 可模擬光源；白色「範圍指示」搭配 DIFFERENCE 可產生反色區域；SATURATION 則可讓光環範圍內的世界呈現灰階。
+- **指定形狀**：手動指定光環形狀，不再依照格線設定決定形狀。此設定會覆蓋場景層級的光環形狀設定。
 
-#### Editing multiple auras at once
+### 同時編輯多個光環
 
-If you select multiple tokens which all share an aura, you can edit that aura on all the tokens at once. You will see a list of which tokens you are editing above the aura settings.
+如果你選取了多個具有相同光環的棋子，就能一次編輯這些棋子上的同一個光環。光環設定上方會列出目前正在編輯的棋子。
 
-![Multi Edit](https://github.com/user-attachments/assets/9f49c5c4-fe6a-43da-b278-a74686760996)
+![多重編輯](https://github.com/user-attachments/assets/9f49c5c4-fe6a-43da-b278-a74686760996)
 
-### Resizing tokens
+## 調整棋子大小
 
-![resize](https://github.com/user-attachments/assets/04b7ebbd-ba29-432b-a654-ebb24ead0ab8)
+![調整大小](https://github.com/user-attachments/assets/04b7ebbd-ba29-432b-a654-ebb24ead0ab8)
 
-When you drag to resize a token, the aura will change size after you let go.
+拖曳調整棋子大小後，放開滑鼠時，光環會自動更新大小。
 
-### Changing grid types
+## 變更格線類型
 
-![grids](https://github.com/user-attachments/assets/8a81c129-0a12-4806-872f-56b5960485ae)
+![格線](https://github.com/user-attachments/assets/8a81c129-0a12-4806-872f-56b5960485ae)
 
-When you change the grid type or measurement type, auras will reshape to be appropriate for the new settings.
+變更格線類型或距離測量方式時，光環會依照新的設定重新調整形狀。
 
-### Repositioning auras
+## 重新定位光環
 
-You can reposition auras relative to their source token using the reposition tool:
+你可以使用重新定位工具，調整光環相對於來源棋子的位置：
 
--   Click the Reposition Auras button at the top right of the 'Edit Auras' tab to activate reposition mode.
--   While the tool is active, draggable icons will appear over each aura. Drag an icon to move the corresponding aura's center relative to its source token.
--   Double-click an icon to reset the aura to its original (centered) position.
--   Click the reposition button again to exit reposition mode.
+1. 在「編輯光環」分頁右上方，點擊「重新定位光環」按鈕以啟用重新定位模式。
+2. 工具啟用後，每個光環上方都會出現可拖曳的圖示。拖曳圖示即可移動對應光環相對於來源棋子的中心位置。
+3. 雙擊圖示可將光環重設為原本置中的位置。
+4. 再次點擊重新定位按鈕即可離開重新定位模式。
 
-This is useful for effects like torches, where you want the aura to emanate from a specific part of the token (e.g., the head of a torch) rather than the center.
+例如火把的光環可以設定從火把頂端發出，而不是從整個棋子的中心發出。
 
-### Managing Presets
+## 管理預設
 
-![Presets](https://github.com/user-attachments/assets/2403a197-e964-4362-bb75-08ae054add69)
+![預設](https://github.com/user-attachments/assets/2403a197-e964-4362-bb75-08ae054add69)
 
-To create presets for new auras, open the Aura Settings action menu in the top left and go to the 'Defaults' tab. These settings are saved to your browser's local storage, so they persist across game sessions (unless you clear your browser data).
+若要建立新光環使用的預設，請開啟左上角的「光環設定」操作面板，並切換至「預設」分頁。設定會儲存在瀏覽器的本機儲存空間，因此在不同遊戲場次之間仍會保留；清除瀏覽器資料時則可能一併清除。
 
-Controls:
+### 預設控制項
 
--   **Preset Name**: Give your preset an informative name. These names show up under the 'New' button dropdown in the Edit tab.
--   **New**: Create a new preset.
--   **Delete**: Delete a preset. You must always have at least one preset, so you can't delete the last one.
--   **Paste**: Paste a previously copied set of aura settings as a preset.
+- **預設名稱**：替預設命名，方便辨識。名稱會顯示在「編輯」分頁的「新增」下拉選單中。
+- **新增**：建立新的預設。
+- **刪除**：刪除預設。至少必須保留一個預設，因此無法刪除最後一個預設。
+- **貼上**：將先前複製的光環設定貼上並建立為預設。
 
-You can also create preset groups, which combine multiple presets into one. To create a preset group, click the arrow next to 'New' in the Defaults tab and click "Create Preset Group".
+你也可以建立預設群組，將多個預設組合在一起。請點擊「預設」分頁中「新增」旁的箭頭，再選擇「新增預設群組」。
 
-Editing preset groups:
+### 編輯預設群組
 
--   **Preset Group Name**: Give your preset group a name.
--   **Presets**: Here you can choose which presets belong to this preset group. Presets can belong to multiple groups, but you can't put a group inside another group.
+- **預設群組名稱**：設定群組名稱。
+- **包含的預設**：選擇要加入此群組的預設。同一個預設可以加入多個群組，但群組不能再包含其他群組。
 
-### Changing settings
+## 設定
 
-![Settings](https://github.com/user-attachments/assets/cd03f631-e349-4903-8cfe-65d8f4fc7fc5)
+![設定](https://github.com/user-attachments/assets/cd03f631-e349-4903-8cfe-65d8f4fc7fc5)
 
-In the 'Settings' tab, there are a couple settings to configure the extension:
+在「設定」分頁中，可以調整擴充功能的個人選項：
 
--   **Enable Context Menu**: Whether to show the 'Add Aura' and 'Edit Aura' items mentioned above. Turn this off to declutter your context menu - you can still edit auras in the action popover.
--   **Show advanced options**: Whether to show some advanced menu items in certain menus like the aura style menu, the layer selection menu, and the blend mode menu.
+- **啟用右鍵選單**：決定是否顯示前述的「新增光環」與「編輯光環」右鍵選單項目。關閉後可以減少右鍵選單項目；仍然可以透過操作面板編輯光環。
+- **顯示進階選項**：決定是否在光環樣式、圖層及混合模式等選單中顯示進階項目。
 
-#### Scene Settings
+### 場景設定
 
-The GM can also access scene-global settings under the Aura Settings action menu in the 'Settings' tab.
+GM 可以在「設定」分頁中調整整個場景共用的選項：
 
--   **Shape to grid**: When enabled, causes auras in the current scene to try to trace out the outline of grid squares within range. When disabled, auras trace the exact set of points within range of the source, even when that cuts through the middle of grid squares.
--   **Override Shape**: When set, causes auras to take on the specified shape, rather than conforming to a shape that traces out the points a certain distance away from the source based on the grid's current measurement settings.
+- **光環貼合格線**：啟用時，光環會盡可能沿著範圍內格線方格的外框顯示；關閉時，光環會依照來源點的實際距離範圍繪製，即使邊界穿過格線方格中央也一樣。
+- **指定形狀**：指定光環使用的形狀，而不依照目前格線的距離測量設定決定形狀。
 
-### Aura Styles
+## 光環樣式
 
-This extension supports several different aura styles. The different types are listed below.
+本擴充功能支援多種光環樣式：
 
-#### Simple
+### 簡約（Simple）
 
-![Simple](https://github.com/user-attachments/assets/2345b74a-3129-4639-9f79-bdffa8b90a63)
+![簡約](https://github.com/user-attachments/assets/2345b74a-3129-4639-9f79-bdffa8b90a63)
 
-A filled area with a solid outline. The color control sets the color of both the fill and stroke, and the opacity controls the opacity of the fill.
+具有實心填色區域與清晰外框。顏色控制會同時設定填色與外框顏色；不透明度則控制填色的不透明程度。
 
-#### Image
+### 圖片（Image）
 
-![Image](https://github.com/user-attachments/assets/e7e624c4-a4cf-47fa-ab88-906ddd3e8408)
+![圖片](https://github.com/user-attachments/assets/e7e624c4-a4cf-47fa-ab88-906ddd3e8408)
 
-An image from your assets. You can find some fun effect images from https://library.jb2a.com.
+使用素材庫中的圖片作為光環。你可以在 https://library.jb2a.com 找到各種效果素材。
 
-#### Bubble
+### 氣泡（Bubble）
 
-![Bubble](https://github.com/user-attachments/assets/dc0f640a-3eae-4e3b-8926-6f5f6e13fdf5)
+![氣泡](https://github.com/user-attachments/assets/dc0f640a-3eae-4e3b-8926-6f5f6e13fdf5)
 
-An area with a gradient that gets more opaque towards the edges. High opacity values are recommended.
+具有漸層效果的區域，越接近邊緣越不透明。建議使用較高的不透明度。
 
-Inspired by [these AoE tokens](https://drive.google.com/drive/folders/16EoOnBMzu2oerC98bZ3HdF4nfk9Fpw_5).
+靈感來自[這些範圍效果 Token](https://drive.google.com/drive/folders/16EoOnBMzu2oerC98bZ3HdF4nfk9Fpw_5)。
 
-#### Glow
+### 光暈（Glow）
 
-![Glow](https://github.com/user-attachments/assets/78afaee3-1adc-4bfe-b357-3a04a214bf4c)
+![光暈](https://github.com/user-attachments/assets/78afaee3-1adc-4bfe-b357-3a04a214bf4c)
 
-An always-circular glow around the token that's lighter in the center. Useful for simulating torches!
+棋子周圍會產生圓形光暈，中心較明亮，適合用來模擬火把等光源。
 
-#### Range
-
-![Range](https://github.com/user-attachments/assets/1be43d2d-2553-43f2-a3eb-c4dc1811137a)
-
-A rangefinder which steps from white to the aura color at each discrete grid unit. Supports all grid types. Darker aura colors are recommended for contrast.
-
-#### Spirits
+### 範圍指示（Range）
 
-![Spirits](https://github.com/user-attachments/assets/88667f53-2a44-46a2-81b4-5dd4dd9326ed)
-
-A fancy one just for fun! Displays animated trails that circle your character while changing color.
-
-#### Solid
-
-![Solid](https://github.com/user-attachments/assets/edd40b87-319b-40ea-840f-cee1da7766e4)
+![範圍指示](https://github.com/user-attachments/assets/1be43d2d-2553-43f2-a3eb-c4dc1811137a)
 
-A utility aura - just draws a flat single color shape. Can be used for interesting effects if combined with blend modes (e.g use the COLOR blend mode to set everything in a circle behind the aura to a certain hue).
+以每個格線單位為間隔，從白色逐步變化為指定的光環顏色。支援所有格線類型，建議使用較深的光環顏色以提高對比。
 
-#### Distort
+### 靈體軌跡（Spirits）
 
-![Distort](https://github.com/user-attachments/assets/e7db6fdd-0e87-488c-abbf-37f73723ce6c)
+![靈體軌跡](https://github.com/user-attachments/assets/88667f53-2a44-46a2-81b4-5dd4dd9326ed)
 
-Bends space around it. Simulate black holes or reality-warping effects. Use the slider in the controls to scale the warping factor.
+裝飾性效果！會在角色周圍顯示變換顏色的動畫軌跡。
 
-## Calling this extension from other extensions
+### 純色（Solid）
 
-If you're another extension developer, you can automate managing auras with this API. Create an object `message` of one of these types:
+![純色](https://github.com/user-attachments/assets/edd40b87-319b-40ea-840f-cee1da7766e4)
 
-```typescript
-interface CreateAurasMessage {
-    type: "CREATE_AURAS";
-    /**
-     *  Item IDs for character images that will receive the aura.
-     */
-    sources: string[];
-    /**
-     * Aura size, e.g 5 for 5ft.
-     */
-    size: number;
-    /**
-     * Style of aura to create. If not provided, the current player's default style will be used.
-     */
-    style?:
-        | "Simple"
-        | "Image"
-        | "Bubble"
-        | "Glow"
-        | "Range"
-        | "Spirits"
-        | "Distort"
-        | "Solid";
-    /**
-     * Hex code, e.g "#d00dad". If not provided, the current player's default color will be used.
-     */
-    color?: string;
-    /**
-     * Number from 0 (fully transparent) to 1 (fully opaque). If not provided, the current player's default opacity will be used.
-     */
-    opacity?: number;
-    /**
-     * ID of player this aura will be visible to. If not provided, the aura will be visible to everyone.
-     * If set to null, the aura will not be visible.
-     */
-    visibleTo?: string | null;
-    /**
-     * Which Owlbear Rodeo layer the aura will be on. If not provided, the 'DRAWING' layer
-     * will be used.
-     */
-    layer?: Layer;
-    /**
-     * Blend mode for effect-based auras. Only used if the `style` parameter is an effect type. If not provided,
-     * the default SRC_OVER value will be used.
-     */
-    blendMode?: BlendMode;
-    /**
-     * Details for image-based auras. Must be provided if and only if the `style` parameter is "Image".
-     */
-    imageBuildParams?: {
-        image: ImageContent;
-        grid: ImageGrid;
-    };
-}
+工具型光環，只繪製單一純色形狀。搭配混合模式可以產生特殊效果，例如使用 COLOR 混合模式，讓光環後方圓形區域內的內容呈現指定色相。
 
-interface RemoveAurasMessage {
-    type: "REMOVE_AURAS";
-    /**
-     *  Item IDs for character images that will have all auras removed.
-     */
-    sources: string[];
-}
+### 扭曲（Distort）
 
-export interface CreateAurasPresetsMessage {
-    type: "CREATE_AURAS_PRESETS";
-    /**
-     *  Item IDs for character images that will receive auras.
-     */
-    sources: string[];
-    /**
-     * Preset or preset group names to create auras from.
-     */
-    presets: string[];
-}
-```
+![扭曲](https://github.com/user-attachments/assets/e7db6fdd-0e87-488c-abbf-37f73723ce6c)
 
-Then send a local broadcast with the message:
-
-```typescript
-await OBR.broadcast.sendMessage("com.desain.emanation/message", message, {
-    destination: "LOCAL",
-});
-```
-
-## Support
-
-If you need support for this extension you can message me in the [Owlbear Rodeo Discord](https://discord.com/invite/u5RYMkV98s) @Nick or open an issue on [GitHub](https://github.com/desain/owlbear-emanation/issues).
+扭曲光環周圍的空間，可用來模擬黑洞或現實扭曲效果。可以使用控制項中的滑桿調整扭曲強度。
