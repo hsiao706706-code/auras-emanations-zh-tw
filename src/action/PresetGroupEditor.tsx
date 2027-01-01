@@ -98,7 +98,7 @@ export function PresetGroupEditor({
                     onClick={() => deletePresetGroup(presetGroup.id)}
                     startIcon={<DeleteIcon />}
                 >
-                    Delete
+                    刪除
                 </Button>
             </CardActions>
         </Card>
