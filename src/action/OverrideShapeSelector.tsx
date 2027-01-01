@@ -1,5 +1,5 @@
-import Square from "@mui/icons-material/CheckBoxOutlineBlank";
-import Circle from "@mui/icons-material/RadioButtonUnchecked";
+import 正方形 from "@mui/icons-material/CheckBoxOutlineBlank";
+import 圓形 from "@mui/icons-material/RadioButtonUnchecked";
 import type { FormControlProps } from "@mui/material";
 import { MenuItem, Select } from "@mui/material";
 import { Control } from "owlbear-utils";
@@ -15,7 +15,7 @@ interface OverrideShapeSelectorProps {
 export const OverrideShapeSelector: FC<
     OverrideShapeSelectorProps & Omit<FormControlProps, "onChange">
 > = ({ value, onChange, ...props }) => (
-    <Control {...props} label="Override Shape" fullWidth>
+    <Control {...props} label="指定形狀" fullWidth>
         <Select
             size="small"
             value={value ?? "none"}
@@ -25,21 +25,21 @@ export const OverrideShapeSelector: FC<
             }}
         >
             <MenuItem value="none">
-                <em>No Override</em>
+                <em>不指定（依照格線設定）</em>
             </MenuItem>
             <MenuItem value="circle">
-                <Circle
+                <圓形
                     fontSize="small"
                     sx={{ verticalAlign: "text-bottom", mr: 1 }}
                 />
-                Circle
+                圓形
             </MenuItem>
             <MenuItem value="square">
-                <Square
+                <正方形
                     fontSize="small"
                     sx={{ verticalAlign: "text-bottom", mr: 1 }}
                 />
-                Square
+                正方形
             </MenuItem>
         </Select>
     </Control>
