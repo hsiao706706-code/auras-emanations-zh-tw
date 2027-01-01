@@ -6,7 +6,7 @@ import { usePlayerStorage } from "../state/usePlayerStorage";
 import type { AuraStyleType } from "../types/AuraStyle";
 import { isAuraStyleType, STYLE_TYPES } from "../types/AuraStyle";
 
-const ADVANCED_STYLES = new Set<AuraStyleType>(["Custom", "Solid"]);
+const ADVANCED_STYLES = new Set<AuraStyleType>(["Custom", "Solid"]);\n\nconst STYLE_NAMES: Record<AuraStyleType, string> = {\n    Simple: "簡約",\n    Image: "圖片",\n    Bubble: "氣泡",\n    Glow: "光暈",\n    Range: "範圍指示",\n    Spirits: "靈體軌跡",\n    Distort: "扭曲",\n    Custom: "自訂效果",\n    Solid: "純色",\n};
 
 interface StyleSelectorProps {
     value: AuraStyleType;
@@ -20,7 +20,7 @@ export const StyleSelector: FC<
         (store) => store.showAdvancedOptions,
     );
     return (
-        <Control {...props} label="Style">
+        <Control {...props} label="樣式">
             <Select
                 size="small"
                 value={value}
