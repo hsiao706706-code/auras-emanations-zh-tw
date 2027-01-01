@@ -17,7 +17,7 @@ export const CustomShaderInput: FC<CustomShaderInputProps> = ({
     return (
         <>
             <FormControl fullWidth sx={{ mb: 1 }}>
-                <FormLabel>Custom SKSL Shader</FormLabel>
+                <FormLabel>自訂 SKSL 著色器</FormLabel>
                 <TextField
                     multiline
                     minRows={6}
@@ -30,7 +30,7 @@ export const CustomShaderInput: FC<CustomShaderInputProps> = ({
                     }}
                     value={displayValue}
                     onChange={(e) => setDisplayValue(e.target.value)}
-                    placeholder="Enter custom SKSL code here..."
+                    placeholder="請在此輸入自訂 SKSL 程式碼……"
                 />
             </FormControl>
             <Button
