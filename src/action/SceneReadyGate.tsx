@@ -13,7 +13,7 @@ export function SceneReadyGate({ children }: { children: React.ReactNode }) {
     } else {
         return (
             <Alert icon={<HourglassIcon />} severity="warning" sx={{ mt: 2 }}>
-                Waiting for scene...
+                正在等待場景載入……
             </Alert>
         );
     }
