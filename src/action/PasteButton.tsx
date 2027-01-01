@@ -23,7 +23,7 @@ export const PasteButton: FC<PasteButtonProps> = ({ onPaste, ...props }) => (
                     throw new Error("Clipboard text empty");
                 }
             } catch (e) {
-                complain("Failed to read clipboard text");
+                complain("無法讀取剪貼簿文字");
                 console.log(e);
                 return;
             }
@@ -36,7 +36,7 @@ export const PasteButton: FC<PasteButtonProps> = ({ onPaste, ...props }) => (
                     throw new Error("Invalid message format");
                 }
             } catch (e) {
-                complain("Failed to parse clipboard contents");
+                complain("無法解析剪貼簿內容");
                 console.log(e);
             }
         }}
