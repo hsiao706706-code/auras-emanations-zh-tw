@@ -29,7 +29,7 @@ export function SizeInput({
                 /*maxWidth: 90, minWidth: 90*/
                 width: 140,
             }}
-            label="Size"
+            label="大小"
         >
             <TextField
                 type="number"
