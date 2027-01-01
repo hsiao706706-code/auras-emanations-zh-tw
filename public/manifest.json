@@ -8,7 +8,7 @@
   "homepage_url": "https://github.com/hsiao706706-code/auras-emanations-zh-tw",
   "action": {
     "title": "光環設定",
-    "icon": "/logo.png",
+    "icon": "/auras-emanations-zh-tw/logo.png",
     "popover": "/auras-emanations-zh-tw/action.html",
     "height": 100,
     "width": 400
