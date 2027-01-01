@@ -116,7 +116,7 @@ const BLEND_MODE_DESCRIPTIONS: Record<
         isAdvanced: true,
     },
     MULTIPLY: {
-        description: "將光環與背景顏色相乘 (darken)",
+        description: "將光環與背景顏色相乘（變暗）",
         isAdvanced: false,
     },
     HUE: {
