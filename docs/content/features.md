@@ -1,7 +1,7 @@
-# Features
+# 功能特色
 
--   ✨ Create auras from shapes, shader effects, or images.
--   🟩 Auras will display the correct shape for the current grid type and grid measurement type. (e.g when using Chebyshev / Chessboard D&D 5e distance, auras will be square)
--   ↔️ Auras will automatically resize after tokens are scaled, so that their boundary is the correct distance away.
--   🎨 Manage any number of auras with any color, opacity, or style.
--   🛠️ Create aura presets for commonly used effects.
+- ✨ 可使用形狀、著色器效果或圖片建立光環。
+- 🟩 光環會依照目前的格線類型與距離測量方式，顯示正確的形狀。例如使用 D&D 5e 棋盤距離（切比雪夫距離）時，光環會呈現正方形。
+- ↔️ 棋子縮放後，光環會自動調整大小，維持正確的距離範圍。
+- 🎨 可自由管理任意數量的光環，並設定顏色、不透明度及樣式。
+- 🛠️ 可建立常用效果的光環預設，方便快速套用。
